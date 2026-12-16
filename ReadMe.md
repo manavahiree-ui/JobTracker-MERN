@@ -34,11 +34,11 @@ JobTracker/
 ├── backend/
 │   ├── models/
 │   │   └── JobApplication.js   # Mongoose schema & validation rules
-│   ├── routes/
+│   ├── Routes/
 │   │   └── jobRoutes.js        # REST API endpoints (CRUD, search/filter, stats)
 │   ├── .env                    # Environment variables (excluded from Git)
 │   ├── package.json
-│   └── server.js               # Express app setup, middleware, MongoDB connection
+│   └── Server.js               # Express app setup, middleware, MongoDB connection
 ├── frontend/
 │   ├── src/
 │   │   ├── api/
@@ -49,4 +49,4 @@ JobTracker/
 │   └── package.json
 ├── screenshots/                # Application, Postman, and Code0 screenshots
 ├── .gitignore
-└── README.md
+└── ReadMe.md
