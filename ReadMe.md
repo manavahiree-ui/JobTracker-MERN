@@ -50,3 +50,20 @@ JobTracker/
 ├── screenshots/                # Application, Postman, and Code0 screenshots
 ├── .gitignore
 └── ReadMe.md
+
+---
+
+## Screenshots
+
+### Dashboard Overview & Application Form
+![JobTrack Dashboard Overview](screenshots/Dashboard.png)
+
+### Applications Table, Search & Status Filters
+![JobTrack Applications Table](screenshots/Dashboardd.png)
+
+### REST API Verification (Postman)
+![Postman API Testing](screenshots/Postman.png)
+
+### Code0 (CodeZero) AI Development Workflow
+![Code0 Schema Validation Review](screenshots/code0-review.jpg)
+![Code0 API Service Layer Review](screenshots/code0.jpg)
