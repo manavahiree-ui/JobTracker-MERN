@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit database credentials)
+.env
+backend/.env
+frontend/.env
+
+# Production builds & logs
+dist/
+build/
+*.log
+.DS_Store
