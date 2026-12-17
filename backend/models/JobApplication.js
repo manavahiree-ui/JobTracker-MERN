@@ -1,12 +1,11 @@
 const mongoose = require("mongoose");
 
-// 1. Define the structure and validation rules (similar to a JPA @Entity class in Java)
 const jobApplicationSchema = new mongoose.Schema(
     {
         companyName: {
             type: String,
             required: [true, "Company name is required"],
-            trim: true // Automatically removes accidental leading/trailing spaces
+            trim: true 
         },
         jobTitle: {
             type: String,
@@ -15,12 +14,12 @@ const jobApplicationSchema = new mongoose.Schema(
         },
         status: {
             type: String,
-            enum: ["Applied", "Interview", "Selected", "Rejected"], // Only these 4 values are allowed
+            enum: ["Applied", "Interview", "Selected", "Rejected"], 
             default: "Applied"
         },
         appliedDate: {
             type: Date,
-            default: Date.now // Defaults to today's date if not provided
+            default: Date.now 
         },
         jobLocation: {
             type: String,
@@ -34,10 +33,9 @@ const jobApplicationSchema = new mongoose.Schema(
         }
     },
     {
-        // Automatically creates 'createdAt' and 'updatedAt' timestamps for every record
         timestamps: true
     }
 );
 
-// 2. Export the Model (MongoDB will automatically create a collection named 'jobapplications')
+//Exporting the Model 
 module.exports = mongoose.model("JobApplication", jobApplicationSchema);
